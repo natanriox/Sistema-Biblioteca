@@ -43,6 +43,5 @@ public class BibliotecaTest {
         } catch (ArquivoNaoExisteException e) {
             System.out.println("Erro: " + e.getMessage());
         }
-
     }
 }
